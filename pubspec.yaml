@@ -17,9 +17,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-
-  assets:
-    - assets/images/BMWM4.jpeg
-    - assets/images/mazda3.jpeg
-    - assets/images/YEISON.jpeg
-    - assets/images/mazda2015.jpeg
